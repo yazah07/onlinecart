@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Top Bar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      background-color: #2874f0;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    /* Logo */
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+    .logo span {
+      font-size: 12px;
+      color: #ffe500;
+    }
+
+    /* Search bar */
+    .search-bar {
+      flex: 1;
+      margin: 0 20px;
+      display: flex;
+    }
+    .search-bar input {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 2px 0 0 2px;
+      font-size: 14px;
+    }
+    .search-bar button {
+      background-color: #ffe500;
+      border: none;
+      padding: 8px 15px;
+      cursor: pointer;
+      border-radius: 0 2px 2px 0;
+      font-weight: bold;
+    }
+
+    /* Nav links */
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    .nav-links a:hover {
+      color: #ffe500;
+    }
+
+    /* Cart icon */
+    .cart {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+    }
+    .cart i {
+      font-size: 18px;
+    }
+  </style>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script>
+    function addToCart(item) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.push(item);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(item + " added to cart!");
+      // Automatically show the cart in rightFrame
+      parent.rightFrame.location.href = 'cart.html';
+    }
+  </script>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo" onclick="parent.rightFrame.location.href='home.html'">
+      📚 BookStore <span>Explore Now</span>
+    </div>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search for books, authors...">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="nav-links">
+      <a href="home.html" target="rightFrame">Home</a>
+      <a href="login.html" target="rightFrame">Login</a>
+      <a href="register.html" target="rightFrame">Register</a>
+      <a href="catalogue.html" target="rightFrame">Catalogue</a>
+    </div>
+
+    <div class="cart" onclick="parent.rightFrame.location.href='cart.html'">
+      <i class="fas fa-shopping-cart"></i> Cart
+    </div>
+  </div>
+
+</body>
+</html>

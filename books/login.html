@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> Login</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f1f3f6;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .login-container {
+        background-color: #fff;
+        display: flex;
+        width: 750px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    /* Left side: welcome */
+    .login-info {
+        background-color: #2874f0;
+        color: white;
+        padding: 40px 30px;
+        flex: 1;
+    }
+    .login-info h2 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+    .login-info p {
+        font-size: 14px;
+        opacity: 0.9;
+        line-height: 1.5;
+    }
+
+    /* Right side: form */
+    .login-form {
+        flex: 1;
+        padding: 40px 30px;
+    }
+    .login-form h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+    .login-form input[type="text"],
+    .login-form input[type="password"] {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 2px;
+        font-size: 14px;
+    }
+    .login-form input[type="submit"] {
+        width: 100%;
+        background-color: #fb641b;
+        border: none;
+        color: white;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 2px;
+        cursor: pointer;
+        margin-bottom: 10px;
+    }
+    .login-form input[type="submit"]:hover {
+        background-color: #d35400;
+    }
+    .login-form input[type="reset"] {
+        width: 100%;
+        background-color: #f0f0f0;
+        border: none;
+        color: #555;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 2px;
+        cursor: pointer;
+    }
+    .login-form input[type="reset"]:hover {
+        background-color: #ddd;
+    }
+
+    /* Small text link */
+    .login-form a {
+        font-size: 14px;
+        text-decoration: none;
+        color: #2874f0;
+    }
+    .login-form a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-info">
+        <h2>Login</h2>
+        <p>Get access to your Orders, Wishlist and Recommendations</p>
+    </div>
+
+    <div class="login-form">
+        <form>
+            <input type="text" name="username" placeholder="Enter Email / Mobile number" required>
+            <input type="password" name="password" placeholder="Enter Password" required>
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset">
+            <p style="margin-top: 10px;">New to our store? <a href="register.html">Create an account</a></p>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Civil Book Catalogue</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #fff;
+    }
+    h2 {
+      color: #004080;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background-color: #f4f4f4;
+    }
+    button {
+      background-color: #007b5e;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #004d3c;
+    }
+  </style>
+  <script>
+    function addToCart(title, author, publisher, price) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.push({
+        title: title,
+        author: author,
+        publisher: publisher,
+        price: price
+      });
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(`${title} has been added to your cart!`);
+    }
+  </script>
+</head>
+<body>
+  <h2>🏗 Civil Book Catalogue</h2>
+  <table>
+    <tr>
+      <th>Cover</th>
+      <th>Book Details</th>
+      <th>Price</th>
+      <th>Action</th>
+    </tr>
+    <tr>
+      <td><img src="xml.jfif" width="100" height="130" alt="Building Construction"></td>
+      <td>Book: Building Construction<br>Author: B.C. Punmia<br>Publisher: Laxmi Publications</td>
+      <td>Rs 60</td>
+      <td><button onclick="addToCart('Building Construction', 'B.C. Punmia', 'Laxmi Publications', 60)">Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td><img src="img.png" width="100" height="130" alt="The Book"></td>
+      <td>Book: The Book<br>Author: Sam<br>Publisher: DMK</td>
+      <td>Rs 4000.5</td>
+      <td><button onclick="addToCart('The Book', 'Sam', 'DMK', 4000.5)">Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td><img src="xml.jfif" width="100" height="130" alt="AI Book"></td>
+      <td>Book: AI<br>Author: S. Russel<br>Publisher: Princeton Hall</td>
+      <td>Rs 6709</td>
+      <td><button onclick="addToCart('AI', 'S. Russel', 'Princeton Hall', 6709)">Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td><img src="img1.webp" width="100" height="130" alt="Pretty"></td>
+      <td>Book: Pretty<br>Author: Dani<br>Publisher: VK</td>
+      <td>Rs 4000.5</td>
+      <td><button onclick="addToCart('Pretty', 'Dani', 'VK', 4000.5)">Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td><img src="img3.webp" width="100" height="130" alt="The Art"></td>
+      <td>Book: The Art<br>Author: Abd<br>Publisher: DOD</td>
+      <td>Rs 1234.5</td>
+      <td><button onclick="addToCart('The Art', 'Abd', 'DOD', 1234.5)">Add to Cart</button></td>
+    </tr>
+    <tr>
+      <td><img src="img4.webp" width="100" height="130" alt="The Wood"></td>
+      <td>Book: The Wood<br>Author: Know<br>Publisher: Vanitha</td>
+      <td>Rs 9000.5</td>
+      <td><button onclick="addToCart('The Wood', 'Know', 'Vanitha', 9000.5)">Add to Cart</button></td>
+    </tr>
+  </table>
+</body>
+</html>

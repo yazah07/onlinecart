@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Category Menu</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #eaecee;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .sidebar {
+      width: 230px;
+      background-color: white;
+      box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+      height: 100vh;
+      padding-top: 10px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      font-size: 18px;
+      padding: 12px;
+      background-color: #010710;
+      color: white;
+      margin: 0;
+    }
+
+    .sidebar a {
+      display: flex;
+      align-items: center;
+      padding: 14px 18px;
+      color: #212121;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid #f0f0f0;
+      transition: all 0.3s ease;
+    }
+
+    .sidebar a:hover {
+      background-color: #2874f0;
+      color: white;
+      padding-left: 24px;
+    }
+
+    .sidebar a i {
+      margin-right: 10px;
+      font-size: 18px;
+    }
+  </style>
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Categories</h2>
+    <a href="cse.html" target="rightFrame"><i class="fas fa-laptop-code"></i> CSE</a>
+    <a href="ece.html" target="rightFrame"><i class="fas fa-broadcast-tower"></i> ECE</a>
+    <a href="eee.html" target="rightFrame"><i class="fas fa-bolt"></i> EEE</a>
+    <a href="civil.html" target="rightFrame"><i class="fas fa-drafting-compass"></i> Civil</a>
+  </div>
+</body>
+</html>

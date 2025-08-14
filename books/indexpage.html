@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>📚 Online Book Store</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f1f3f6;
+        }
+    </style>
+</head>
+
+<!-- Frameset Layout -->
+<frameset rows="60px,*" border="0" framespacing="0" frameborder="0">
+    <!-- Top Header -->
+    <frame src="top.html" name="topFrame" scrolling="no" noresize 
+           style="background-color: #2874f0; border: none;" />
+
+    <!-- Sidebar + Main Content -->
+    <frameset cols="230px,*" border="0" framespacing="0" frameborder="0">
+        <!-- Sidebar Menu -->
+        <frame src="left.html" name="leftFrame" scrolling="auto" noresize 
+               style="background-color: #fff; border-right: 1px solid #ddd;" />
+
+        <!-- Main Content -->
+        <frame src="home.html" name="rightFrame" scrolling="auto" 
+               style="background-color: #ffffff;" />
+    </frameset>
+</frameset>
+
+<noframes>
+    <body>
+        <p>Your browser does not support frames. Please use a modern browser to view this site.</p>
+    </body>
+</noframes>
+</html>
